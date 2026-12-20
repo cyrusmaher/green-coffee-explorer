@@ -8,3 +8,5 @@ screenshot_full.png
 snapshot_listing.md
 scrape_sweet_marias.py
 sweet_marias_green_coffee.csv
+# roborev snapshots
+/.roborev/
